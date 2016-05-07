@@ -1,9 +1,6 @@
 
 
-:hov
 
-
-`.cls`
 
 `element.style {`
 `}`![](https://images.unsplash.com/photo-1451550884791-8cc10333cc1c?ixlib=rb-0.3.5&q=80&fm=jpg&crop=entropy&s=4af170a669d702)
